@@ -6,9 +6,9 @@ This project aims to present the data on crime rates published by Uniform Crime 
 
 With the rendered webpage, users will be able to:
 
-* [ ]See a rendered cholopleth map of the US by states, colored by the severity of the crime rate
-* [ ]Select the different years through a sliding scale and see the colors change accordingly (based on crime rate)
-* [ ]Select different categories of crime: Violent (Murder, Rape, Robbery, Aggravated Assault); Property (Burglary, Larceny-theft, Motor vehicle)
+* [ ] See a rendered cholopleth map of the US by states, colored by the severity of the crime rate
+* [ ] Select the different years through a sliding scale and see the colors change accordingly (based on crime rate)
+* [ ] Select different categories of crime: Violent (Murder, Rape, Robbery, Aggravated Assault); Property (Burglary, Larceny-theft, Motor vehicle)
 
 In addition, the project will include:
 * [ ] a production README
