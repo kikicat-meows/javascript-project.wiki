@@ -21,7 +21,6 @@ In addition, the project will include:
 
 The project will be implemented with the following technologies:
 * JavaScript
-* jQuery
 * D3
 * GeoJSON
 * CSS
@@ -33,7 +32,7 @@ The project will be implemented with the following technologies:
 
 **Day 2**: Setup backend data tables and test the ability to grab the correct data from correct year and map with D3.
 
-**Day 3**: Same as Day 2.
+**Day 3**: Add more yearly data - ensure radio button selection works without jQuery code (then remove jQuery completely). Play around with dropdown design to see if it's better graphics.
 
 **Day 4**: Complete the remaining tables and design functionality and styling of page rendered. Push to Heroku without errors.
 
