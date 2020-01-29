@@ -21,9 +21,10 @@ In addition, the project will include:
 
 The project will be implemented with the following technologies:
 * JavaScript
+* jQuery
 * D3
-* DataMaps (possibly) - uses D3.js
-* either jQuery-CSV or Papa Parse to convert CSV files to mappable data.
+* GeoJSON
+* CSS
 
 
 ## Implementation Timeline:
