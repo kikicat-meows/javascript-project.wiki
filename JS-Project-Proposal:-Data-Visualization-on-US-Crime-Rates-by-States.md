@@ -14,7 +14,7 @@ In addition, the project will include:
 * [ ] a production README
 
 ## Wireframes
-![sample of the map, will add radio buttons underneath and slider](https://imgur.com/bflEdiZ)
+![to add radio button & slider for year](https://imgur.com/bflEdiZ)
 
 
 ## Architecture & Technologies
