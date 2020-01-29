@@ -14,7 +14,7 @@ In addition, the project will include:
 * [ ] a production README
 
 ## Wireframes
-![to add radio button & slider for year](https://imgur.com/bflEdiZ)
+![to add radio button & slider for year](https://imgur.com/a/HD3ETIe)
 
 
 ## Architecture & Technologies
