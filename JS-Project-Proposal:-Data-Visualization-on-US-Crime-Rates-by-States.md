@@ -29,7 +29,7 @@ The project will be implemented with the following technologies:
 
 ## Implementation Timeline:
 
-**Day 1**: Setup all necessary Node Modules - getting webpack up and running. Write a basic entry file and bare bones of necessary script. Research on understanding D3 and Papa Parse in order to decide the correct format of CSV to use.
+**Day 1**: Write a basic entry file and bare bones of necessary script. Research on understanding D3 and Papa Parse in order to decide the correct format of CSV to use.
 
 **Day 2**: Setup backend data tables and test the ability to grab the correct data from correct year and map with D3.
 
@@ -41,5 +41,6 @@ The project will be implemented with the following technologies:
 ## Bonus Features:
 
 * [ ] Adding a different color theme for each type of crime rate (or at least different between Violent / Property), whatever looks best from a display perspective.
+* [ ] Expand data set to start from 1960; tweak year slider accordingly.
 * [ ] Finding more relevant data using states and also select to have it rendered on the map.
 * [ ] Experiment with D3 to see if it's possible to render two types of color and compare side by side perhaps to find correlations.
