@@ -14,7 +14,7 @@ In addition, the project will include:
 * [ ] a production README
 
 ## Wireframes
-[Imgur](https://imgur.com/bflEdiZ)
+[Imgur](https://imgur.com/ydpOXg8)
 
 
 ## Architecture & Technologies
