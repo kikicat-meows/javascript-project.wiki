@@ -13,6 +13,10 @@ With the rendered webpage, users will be able to:
 In addition, the project will include:
 * [ ] a production README
 
+## Wireframes
+![sample of the map, will add radio buttons underneath and slider](https://imgur.com/bflEdiZ)
+
+
 ## Architecture & Technologies
 
 The project will be implemented with the following technologies:
